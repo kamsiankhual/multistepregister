@@ -1,0 +1,13 @@
+1. composer create-project
+2. env
+3. create DB
+4. migration > Users table
+5. User model
+6. install breeze
+7. layouts > auth > header, footer, index file
+8. views > auth > registerstep1,2,3 file
+9. controllers > auth > RegisteredUserController.php - view('auth.registerstep1')
+10. libs > toastr-master & jQuery & flatpickr 
+11. routes > web.php > register route 3
+12. RegisteredUserController > createstep1,2,3 & storestep1,2,3
+13. kam@gmail.com ||  123456789
